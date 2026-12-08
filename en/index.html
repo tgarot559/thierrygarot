@@ -315,6 +315,20 @@ p{text-wrap:pretty}
 .scard span:not(.go):not(.ball){color:#d7e3ff;font-size:16px}
 .scard .go{margin-top:6px;align-self:flex-start;background:var(--orange);color:#1a0e00;font-weight:800;font-size:15px;padding:10px 18px;border-radius:999px}
 @media(max-width:900px){.sport .sgrid{grid-template-columns:minmax(0,1fr)}}
+.teamp{background:var(--bg)}
+.teamp .k{font-size:14px;font-weight:800;color:var(--orange);letter-spacing:.02em}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.tcard{display:flex;flex-direction:column;gap:10px;padding:26px 24px;border-radius:24px;border:1px solid var(--line);background:var(--bg)}
+.tcard.star{border:2px solid var(--orange)}
+.tcard .k{font-size:14px}
+.tcard b{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(22px,2.4vw,26px);line-height:1.2}
+.tcard p{margin:0;color:var(--soft);font-size:16px}
+.tcard .d{font-weight:800;font-size:15px;color:var(--ink)}
+.twhy{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:22px 0 0}
+.twhy li{background:var(--cream);border-radius:18px;padding:14px 16px;font-size:15px}
+.twhy b{display:block;font-size:16px}
+@media(max-width:900px){.tgrid{grid-template-columns:minmax(0,1fr)}.twhy{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){.twhy{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "925ede43cc304aaf8a6ef513f17c56c9"}'></script><!-- End Cloudflare Web Analytics -->
 <script>(function(){try{var u='https://thierrygarot-stats.thierry-garot-17.workers.dev/hit',d=JSON.stringify({p:location.pathname,r:document.referrer,l:navigator.language});if(navigator.sendBeacon){navigator.sendBeacon(u,d)}else{fetch(u,{method:'POST',body:d,keepalive:true})}}catch(e){}})();</script>
@@ -558,6 +572,27 @@ p{text-wrap:pretty}
   </div>
 </section>
 
+<section class="band teamp" id="equipes" aria-labelledby="equipes-t">
+  <div class="wrap">
+    <span class="k">For companies</span>
+    <h2 id="equipes-t">Pickleball for your teams</h2>
+    <p class="lead">A team shows its true colours on a court better than in a meeting room. Your people play doubles, then discover what the game revealed about them: who anticipates, who reassures, who makes the other one play. The debrief turns these observations into practices for the following Monday.</p>
+    <ul class="twhy">
+      <li><b>Played in pairs</b>You can't win alone: you have to talk and trust each other.</li>
+      <li><b>15 minutes to learn</b>The director and the intern start at the same level.</li>
+      <li><b>All ages, all abilities</b>Moderate effort, and a wheelchair version exists.</li>
+      <li><b>A new sport</b>Almost nobody has played it: hierarchies fade away.</li>
+    </ul>
+    <div class="tgrid">
+      <div class="tcard"><span class="k">1 hour</span><b>The spark</b><p>A talk on a team's zone of genius, brought to life through doubles play. Ideal to open a seminar or a convention.</p><span class="d">Up to 100 people · quote on request</span></div>
+      <div class="tcard star"><span class="k">Half a day</span><b>The team at play</b><p>Talk, introduction and doubles matches, then a group debrief and team commitments. Equipment provided, play supervised by a qualified sports instructor.</p><span class="d">8 to 24 people · quote on request</span></div>
+      <div class="tcard"><span class="k">One or two days</span><b>The turnkey seminar</b><p>The half day, plus meeting room, courts, meals and accommodation in a partner hotel. A complete package, with nothing to organise yourself.</p><span class="d">8 to 24 people · quote on request</span></div>
+    </div>
+    <div class="btns" style="margin-top:24px"><a class="btn hot" href="tel:+33756866000">Call me: +33 7 56 86 60 00</a><a class="btn ghost" href="https://www.linkedin.com/in/thierry-garot">Message me on LinkedIn</a></div>
+    <p class="small">Charente-Maritime and Nouvelle-Aquitaine, anywhere in France on request. Sessions in French or English. Hoteliers, this seminar can also become part of your offer: let's talk.</p>
+  </div>
+</section>
+
 <section class="band follow" aria-labelledby="follow-t">
   <div class="wrap">
     <h2 id="follow-t">Let’s stay in touch</h2>
@@ -584,7 +619,7 @@ p{text-wrap:pretty}
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
     <span>Made by Thierry, on the Atlantic coast.</span>
-    <span class="sec"><a href="../qui-est-thierry-garot/" hreflang="fr">Who is Thierry Garot?</a> · <a href="#conferences">My talk</a> · <a href="#charte">My charter</a> · <a href="#parcours">Career</a> · <a href="#roman">My novel</a> · <a href="#sport">Pickleball</a></span>
+    <span class="sec"><a href="../qui-est-thierry-garot/" hreflang="fr">Who is Thierry Garot?</a> · <a href="#conferences">My talk</a> · <a href="#charte">My charter</a> · <a href="#parcours">Career</a> · <a href="#roman">My novel</a> · <a href="#sport">Pickleball</a> · <a href="#equipes">Pickleball for teams</a></span>
     <span class="inst"><button type="button" id="installBtn">Install the app on my phone</button><small id="installTip" hidden>On iPhone: tap Share, then “Add to Home Screen”. On Android: menu ⋮, then “Install app”.</small></span>
     <span><a href="https://votrezonedegenie.fr">Zone de génie</a> · <a href="https://getlinora.fr">getLinora</a> · <a href="https://sillaj.me">Sillaj</a> · <a href="https://inclusio-formation.com">Inclusio Formation</a> · <a href="https://www.amazon.fr/dp/B0FYFWJ9XP">2037</a> · <a href="press/">Press and speaking</a></span>
   </div>
