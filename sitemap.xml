@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://thierrygarot.fr/</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://thierrygarot.fr/en/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://thierrygarot.fr/presse/</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://thierrygarot.fr/en/press/</loc><lastmod>2026-11-25</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://thierrygarot.fr/</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://thierrygarot.fr/img/thierry-garot.jpg</image:loc></image:image><image:image><image:loc>https://thierrygarot.fr/img/livre-couverture.jpg</image:loc></image:image></url>
+<url><loc>https://thierrygarot.fr/en/</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://thierrygarot.fr/img/thierry-garot.jpg</image:loc></image:image><image:image><image:loc>https://thierrygarot.fr/img/livre-couverture.jpg</image:loc></image:image></url>
+<url><loc>https://thierrygarot.fr/presse/</loc><lastmod>2026-11-25</lastmod><image:image><image:loc>https://thierrygarot.fr/img/thierry-garot.jpg</image:loc></image:image></url>
+<url><loc>https://thierrygarot.fr/en/press/</loc><lastmod>2026-11-25</lastmod><image:image><image:loc>https://thierrygarot.fr/img/thierry-garot.jpg</image:loc></image:image></url>
 <url><loc>https://thierrygarot.fr/articles/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://thierrygarot.fr/articles/interface-garantie-avant-credit.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://thierrygarot.fr/articles/adoption-talents.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://thierrygarot.fr/livre/</loc><lastmod>2026-11-26</lastmod></url>
-<url><loc>https://thierrygarot.fr/qui-est-thierry-garot/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://thierrygarot.fr/livre/</loc><lastmod>2026-11-26</lastmod><image:image><image:loc>https://thierrygarot.fr/img/livre-couverture.jpg</image:loc></image:image></url>
+<url><loc>https://thierrygarot.fr/qui-est-thierry-garot/</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://thierrygarot.fr/img/thierry-garot.jpg</image:loc></image:image></url>
 <url><loc>https://thierrygarot.fr/articles/accessibilite-numerique-eaa-entreprises.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://thierrygarot.fr/articles/pickleball-debuter-en-france.html</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
